@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251063744841",
+    "project_id": "ecommercecourcekh",
+    "storage_bucket": "ecommercecourcekh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251063744841:android:b3d041bbece0cdde818298",
+        "android_client_info": {
+          "package_name": "com.example.ecommercecourcekh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9eS7lPLl7D-rYtkWFg7wtNRkEZI6UHIo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
