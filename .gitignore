@@ -44,4 +44,4 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 # Firebase service account (local only)
-assets/service-account.json
+assets/service-account.jsonassets/service-account.json
